@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AG Digital Solutions</title>
+</head>
+<body>
+
+<h1>Welcome to AG Digital Solutions</h1>
+<p>Your one-stop solution for all digital services.</p>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Our Services</h2>
+<ul>
+    <li>Web Development</li>
+    <li>SEO</li>
+    <li>Google Ads</li>
+    <li>Social Media Marketing</li>
+</ul>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+</head>
+<body>
+
+<h1>About Us</h1>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<p>We are AG Digital Solutions, providing high-quality digital marketing and web development services.</p>
+
+</body>
+</html>

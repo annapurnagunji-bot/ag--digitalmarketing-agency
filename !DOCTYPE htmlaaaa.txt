@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AG Digital Solutions</title>
+</head>
+<body>
+
+<h1>Welcome to AG Digital Solutions</h1>
+<p>Your one-stop solution for all digital services.</p>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Our Services</h2>
+<ul>
+    <li>Web Development</li>
+    <li>SEO</li>
+    <li>Google Ads</li>
+    <li>Social Media Marketing</li>
+</ul>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+</head>
+<body>
+
+<h1>About Us</h1>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<p>We are AG Digital Solutions, providing high-quality digital marketing and web development services.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services</title>
+</head>
+<body>
+
+<h1>Our Services</h1>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<ul>
+    <li>Website Development</li>
+    <li>SEO Optimization</li>
+    <li>Backlinks Creation</li>
+    <li>Google Ads</li>
+    <li>Meta Ads</li>
+    <li>Video Editing</li>
+</ul>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+</head>
+<body>
+
+<h1>Contact Us</h1>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<p>Email: agdigitalsolutions@gmail.com</p>
+<p>Phone: +91 70956 90215</p>
+
+<form>
+    Name:<br>
+    <input type="text"><br><br>
+
+    Email:<br>
+    <input type="email"><br><br>
+
+    Message:<br>
+    <textarea></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

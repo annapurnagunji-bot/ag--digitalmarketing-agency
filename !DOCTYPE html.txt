@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services</title>
+</head>
+<body>
+
+<h1>Our Services</h1>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<ul>
+    <li>Website Development</li>
+    <li>SEO Optimization</li>
+    <li>Backlinks Creation</li>
+    <li>Google Ads</li>
+    <li>Meta Ads</li>
+    <li>Video Editing</li>
+</ul>
+
+</body>
+</html>
